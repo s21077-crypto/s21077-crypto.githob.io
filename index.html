@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-Hans" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <meta
+      name="description"
+      content="Leo.dev (The Tinkerer) — Decoding complexity. Designing solutions. Engineering the future."
+    />
+    <title>Leo.dev (The Tinkerer)</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (() => {
+        try {
+          const stored = localStorage.getItem("leo_theme");
+          if (stored === "light" || stored === "dark") {
+            document.documentElement.dataset.theme = stored;
+          } else {
+            document.documentElement.dataset.theme = "dark";
+          }
+        } catch {
+          document.documentElement.dataset.theme = "dark";
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skipLink" href="#main">跳到主要內容</a>
+
+    <header id="siteHeader" class="siteHeader">
+      <div class="container" id="navMount"></div>
+    </header>
+
+    <main id="main" class="main">
+      <section id="hero" class="section sectionHero">
+        <div class="container" id="heroMount"></div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container" id="aboutMount"></div>
+      </section>
+
+      <section id="achievements" class="section">
+        <div class="container" id="achievementsMount"></div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container" id="projectsMount"></div>
+      </section>
+
+      <section id="activities" class="section">
+        <div class="container" id="activitiesMount"></div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container" id="skillsMount"></div>
+      </section>
+
+      <section id="gallery" class="section">
+        <div class="container" id="galleryMount"></div>
+      </section>
+
+      <section id="game" class="section">
+        <div class="container" id="gameMount"></div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container" id="contactMount"></div>
+      </section>
+    </main>
+
+    <footer class="siteFooter">
+      <div class="container" id="footerMount"></div>
+    </footer>
+
+    <script defer src="nav.js"></script>
+    <script defer src="hero.js"></script>
+    <script defer src="about.js"></script>
+    <script defer src="achievements.js"></script>
+    <script defer src="projects.js"></script>
+    <script defer src="activities.js"></script>
+    <script defer src="skills.js"></script>
+    <script defer src="gallery.js"></script>
+    <script defer src="game.js"></script>
+    <script defer src="contact.js"></script>
+    <script defer src="footer.js"></script>
+    <script defer src="main.js"></script>
+  </body>
+</html>
